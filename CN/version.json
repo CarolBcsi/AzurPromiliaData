@@ -3,17 +3,17 @@
  "platform": "android",
  "client_version": "1.0.1",
  "resource_versions": {
-  "default_package": "3292500",
-  "raw_base_package": "3292500",
-  "raw_nostreaming_package": "3292500",
-  "raw_streaming_package": "3292500",
+  "default_package": "35089360",
+  "raw_base_package": "35102512",
+  "raw_nostreaming_package": "35102511",
+  "raw_streaming_package": "35102512",
   "static_package": "2868078"
  },
  "languages": [
   "chs"
  ],
- "tables": 2264,
+ "tables": 2265,
  "text_counts": {
-  "zh-CN": 450376
+  "zh-CN": 473316
  }
 }
