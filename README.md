@@ -6,8 +6,8 @@
 
 | 目录 | 区服 | 客户端 | 资源版本 | 文本 |
 | --- | --- | --- | --- | --- |
-| `CN` | 国服 | Android 1.0.1 | 35102512（2026-12-17 更新，源千代） | 简体中文 |
-| `JP` | 日服 | Android 1.0.0 | 3510736 / 35107083（2026-12-17 更新） | 日本語 |
+| `CN` | 国服 | Android 1.0.1 | 35614636（2026-12-20 更新） | 简体中文 |
+| `JP` | 日服 | Android 1.0.0 | 3538220 / 35381905（2026-12-18 更新） | 日本語 |
 
 ## 目录
 
@@ -50,8 +50,8 @@ Game data of Azur Promilia (蓝色星原：旅谣): the config tables and texts 
 
 | Folder | Server | Client | Resources | Texts |
 | --- | --- | --- | --- | --- |
-| `CN` | China | Android 1.0.1 | 35102512 (2026-12-17 update, Minamoto Chiyo) | Simplified Chinese |
-| `JP` | Japan | Android 1.0.0 | 3510736 / 35107083 (2026-12-17 update) | Japanese |
+| `CN` | China | Android 1.0.1 | 35614636 (2026-12-20 update) | Simplified Chinese |
+| `JP` | Japan | Android 1.0.0 | 3538220 / 35381905 (2026-12-18 update) | Japanese |
 
 - `<server>/tables/<table>.json`: 2265 config tables, one file each, in the format above. Columns with `"text": true` hold text keys, look them up in `texts` by language.
 - `<server>/version.json`: client version, resource versions and text counts.
