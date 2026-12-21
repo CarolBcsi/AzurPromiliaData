@@ -3,10 +3,10 @@
  "platform": "android",
  "client_version": "jp-android-1.0.0",
  "resource_versions": {
-  "default_package": "3510736",
-  "raw_base_package": "35107083",
-  "raw_nostreaming_package": "3510736",
-  "raw_streaming_package": "35107083"
+  "default_package": "3538220",
+  "raw_base_package": "35381905",
+  "raw_nostreaming_package": "3538220",
+  "raw_streaming_package": "35381905"
  },
  "languages": [
   "jp"
