@@ -3,10 +3,10 @@
  "platform": "android",
  "client_version": "1.0.1",
  "resource_versions": {
-  "default_package": "35089360",
-  "raw_base_package": "35102512",
-  "raw_nostreaming_package": "35102511",
-  "raw_streaming_package": "35102512",
+  "default_package": "35614636",
+  "raw_base_package": "35614636",
+  "raw_nostreaming_package": "35614636",
+  "raw_streaming_package": "35614636",
   "static_package": "2868078"
  },
  "languages": [
