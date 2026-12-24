@@ -34,11 +34,12 @@
 }
 ```
 
-`text` 为 `true` 的列存的是文本键，到 `texts` 里按语言查。`comment` 是游戏策划表自带的列注释。
+`text` 为 `true` 的列存的是文本键，到 `texts` 里按语言查。键是有符号的 64 位整数，可以是负数。`comment` 是游戏策划表自带的列注释。
 
 ## 说明
 
 - 游戏更新后更新数据，提交信息写明客户端和资源版本。
+- 2026-12-24 补全：此前负数键的文本漏掉了，国服少 13,737 条、日服少 13,748 条，在 `skill_level`、`words`、`task_target`、`task_step` 四张表和 `apc/` 里用到它们的数据中。更早下载的请重新获取；行、列和原有文本没有变化。
 - 不提供解包工具。
 - 游戏数据的版权归游戏的开发和发行方所有，本仓库仅供学习和研究。
 
@@ -53,9 +54,11 @@ Game data of Azur Promilia (蓝色星原：旅谣): the config tables and texts 
 | `CN` | China | Android 1.0.1 | 35614636 (2026-12-20 update) | Simplified Chinese |
 | `JP` | Japan | Android 1.0.0 | 3538220 / 35381905 (2026-12-18 update) | Japanese |
 
-- `<server>/tables/<table>.json`: 2265 config tables, one file each, in the format above. Columns with `"text": true` hold text keys, look them up in `texts` by language.
+- `<server>/tables/<table>.json`: 2265 config tables, one file each, in the format above. Columns with `"text": true` hold text keys, look them up in `texts` by language; keys are signed 64-bit integers and can be negative.
 - `<server>/version.json`: client version, resource versions and text counts.
 - `CN/asset-paths.json`: resource id to resource path.
 - `apc/`: the data [AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) uses, with item icons and the names in every language; open-world maps, region polygons, map labels, markers and teleports, every static object placement, gathering, bosses, kibo, eggs and collection buildings. `map_textures/` holds the minimap tiles, maps, SDF masks and map icons as lossless WebP, described by `map_textures.json`. Positions are game world metres, x east and z north.
+
+Completed on 2026-12-24: texts with a negative key had been left out, 13,737 in `CN` and 13,748 in `JP`, in the tables `skill_level`, `words`, `task_target` and `task_step` and in the `apc/` data made from them. Copies downloaded earlier should be fetched again; rows, columns and the other texts did not change.
 
 The data is updated after game updates, the commit message names the versions. No extraction tool is provided. The game data is the property of its developer and publisher; this repository is for study and research only.
